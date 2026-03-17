@@ -1,0 +1,8 @@
+package com.example.ChatbotMessage.repo;
+
+
+import com.example.ChatbotMessage.model.Message;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface MessageRepo extends JpaRepository<Message, Long> {
+}
